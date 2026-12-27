@@ -1,3 +1,5 @@
+<a href="README.md"><img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/gb.svg" width="24" alt="English"> <b>English</b></a> &nbsp;|&nbsp; <a href="README.es.md"><img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/es.svg" width="24" alt="Español"> Español</a> &nbsp;|&nbsp; <a href="README.ca.md"><img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/es-ct.svg" width="24" alt="Català"> Català</a>
+
 # AceleraSEO
 
 > The open-source **autonomous SEO strategist**. Not another data dashboard — a decision engine that senses your real rankings, decides the winnable strategy for *your* business, acts, and learns from the results.
